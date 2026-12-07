@@ -13,7 +13,7 @@ autoDedupe: true
 dedupePeers: true
 addMissingPeerTypes: true
 # virtualStoreType: global
-# https://github.com/orgs/pnpm/discussions/16300
+# https://github.com/vercel/next.js/issues/102824
 trustPolicy: no-downgrade
 trustPolicyIgnoreAfter: 10080 # 1 week
 minimumReleaseAge: 1440 # 1 day
