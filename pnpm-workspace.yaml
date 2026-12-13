@@ -7,10 +7,10 @@ allowBuilds:
   sharp: false
   unrs-resolver: false
 lockfile:
+  format: v13
   includeResolutionSettings: true
 saveTypes: true
 autoDedupe: true
-dedupePeers: true
 addMissingPeerTypes: true
 # virtualStoreType: global
 # https://github.com/vercel/next.js/issues/102824
