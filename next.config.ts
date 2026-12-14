@@ -1,9 +1,10 @@
 import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
-    // experimental: {
-    //     turbopackDetectGlobalVirtualStore: true,
-    // },
+    experimental: {
+        // turbopackDetectGlobalVirtualStore: true,
+        agentUpgrade: false,
+    },
     cacheComponents: true,
     partialPrefetching: true,
     reactCompiler: true,
@@ -15,6 +16,7 @@ const nextConfig: NextConfig = {
             },
         },
     },
+    agentRules: false,
     poweredByHeader: false,
 }
 
